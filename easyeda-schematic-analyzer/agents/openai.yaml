@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创EDA原理图分析"
+  short_description: "解析嘉立创EDA工程，可靠查询器件、引脚与网络连接关系"
+  default_prompt: "Use $easyeda-schematic-analyzer to analyze this 嘉立创 EDA project and trace its schematic connectivity."
